@@ -360,3 +360,5 @@ The pages in `docs/duet/` and `docs/connect/`, and the GIFs in `docs/stages/`, a
 [site/README.md](site/README.md).
 
 <p align="center"><sub><code>( ˘ ³˘)♥</code> made for agents that make things</sub></p>
+
+**Guides:** [How to change something](CONTRIBUTING.md) · [notes for agents](AGENTS.md) · [whose work we use](THIRD-PARTY.md)
