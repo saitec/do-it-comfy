@@ -2,6 +2,8 @@
 
 <h1 align="center">Every interface is a harness now.</h1>
 
+<p align="center"><b>Hosted version:</b> <a href="https://saitec.github.io/do-it-comfy/">saitec.github.io/do-it-comfy</a></p>
+
 <p align="center"><b>Do It Comfy: your agent drives ComfyUI.</b> The terminal, the chat window, your editor, the canvas, a cloud agent on your phone:<br>
 wherever your agent lives becomes a full creative studio. Nobody needs one more app. <code>( ◕‿◕ )</code></p>
 
